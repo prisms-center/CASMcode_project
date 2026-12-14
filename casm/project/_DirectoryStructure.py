@@ -236,7 +236,7 @@ class DirectoryStructureV1:
             return (
                 self.bset_dir(bset=bset)
                 / str(i_equiv)
-                / (projectname + f"_Clexulator_{bset}.cc")
+                / (projectname + f"_Clexulator_{bset}_{i_equiv}.cc")
             )
 
     def clexulator_o(
@@ -254,7 +254,7 @@ class DirectoryStructureV1:
             return (
                 self.bset_dir(bset=bset)
                 / str(i_equiv)
-                / (projectname + f"_Clexulator_{bset}.o")
+                / (projectname + f"_Clexulator_{bset}_{i_equiv}.o")
             )
 
     def clexulator_so(
@@ -272,7 +272,7 @@ class DirectoryStructureV1:
             return (
                 self.bset_dir(bset=bset)
                 / str(i_equiv)
-                / (projectname + f"_Clexulator_{bset}.so")
+                / (projectname + f"_Clexulator_{bset}_{i_equiv}.so")
             )
 
     # -- Calculations and reference --------
@@ -653,7 +653,7 @@ class DirectoryStructure:
             return (
                 self.bset_dir(bset=bset)
                 / str(i_equiv)
-                / (projectname + f"_Clexulator_{bset}.cc")
+                / (projectname + f"_Clexulator_{bset}_{i_equiv}.cc")
             )
 
     def clexulator_o(
@@ -671,7 +671,7 @@ class DirectoryStructure:
             return (
                 self.bset_dir(bset=bset)
                 / str(i_equiv)
-                / (projectname + f"_Clexulator_{bset}.o")
+                / (projectname + f"_Clexulator_{bset}_{i_equiv}.o")
             )
 
     def clexulator_so(
@@ -689,7 +689,7 @@ class DirectoryStructure:
             return (
                 self.bset_dir(bset=bset)
                 / str(i_equiv)
-                / (projectname + f"_Clexulator_{bset}.so")
+                / (projectname + f"_Clexulator_{bset}_{i_equiv}.so")
             )
 
     def equivalents_info(
