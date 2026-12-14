@@ -447,7 +447,10 @@ class BsetData:
             s += "- (No basis set specifications)"
             return s
 
-        clexulator = self.make_clexulator()
+        if self.clex_basis_specs.is_periodic():
+            clexulator = self.make_clexulator()
+        else:
+            clexulator = self.make_local_clexulator()
         if clexulator is None:
             s += "- (No Clexulator, requires `update`)"
             return s
